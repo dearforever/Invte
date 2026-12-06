@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Wedding Invitation — Himanshu &amp; Himanshi</title>
+<title>Wedding Invitation — Pratik &amp; Shraddha</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -47,6 +47,10 @@ section{padding:clamp(4rem,12vw,8rem) 1.5rem;text-align:center;position:relative
 h2{font:400 clamp(2.4rem,10vw,4.5rem)/1.1 var(--script);color:var(--gold2);margin-bottom:1rem}
 .orn{display:block;margin:1rem auto;width:180px;height:14px;background:linear-gradient(90deg,#0000,var(--gold),#0000) center/100% 1px no-repeat}
 .orn::after{content:"❖";color:var(--gold);display:block;font-size:14px;line-height:14px;background:var(--deep);width:30px;margin:0 auto}
+.prose{max-width:640px;margin:1.2rem auto 0;font-size:1.18rem;line-height:1.75}
+.prose p+p{margin-top:1rem}
+.prose .lead{font-style:italic;color:var(--gold2);font-size:1.3rem}
+.prose .sig{margin-top:1.4rem;color:var(--gold2);font-style:italic}
 #cdh{font:600 clamp(1.3rem,6vw,2.2rem) var(--cin);letter-spacing:.15em}
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:480px;margin:2rem auto}
 .cd div{border:1px solid #d8b46a77;padding:1rem .4rem;background:#0004;border-radius:18px}
@@ -64,7 +68,8 @@ h2{font:400 clamp(2.4rem,10vw,4.5rem)/1.1 var(--script);color:var(--gold2);margi
 .couple-card{border:1px solid #d8b46a55;background:#0003;border-radius:24px;padding:1.5rem 1rem;box-shadow:0 10px 30px #0005}
 .couple-img{width:100%;aspect-ratio:3/4;border-radius:16px;object-fit:cover;margin-bottom:1rem;border:1px solid #d8b46a77}
 .couple-card h3{font:400 2.2rem var(--script);color:var(--gold2);margin-bottom:.4rem}
-.couple-card p{font-size:.98rem;opacity:.85}
+.couple-card .role{font:.72rem var(--cin);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.couple-card p{font-size:.98rem;opacity:.88}
 @media(max-width:600px){.couple-grid{grid-template-columns:1fr}}
 
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;max-width:900px;margin:2rem auto}
@@ -121,23 +126,28 @@ select option{color:#000}
  <span class="scrollcue">SCROLL ↓</span>
 </header>
 
-<section class="alt"><div class="wrap"><h2 class="rv">Welcome</h2><i class="orn"></i><p class="rv" id="welcome"></p></div></section>
+<section><div class="wrap"><h2 class="rv">Welcome</h2><i class="orn"></i><div class="prose rv" id="welcome"></div></div></section>
 
 <!-- THE COUPLE SECTION -->
-<section><div class="wrap"><h2 class="rv">The Couple</h2><i class="orn"></i>
+<section class="alt"><div class="wrap"><h2 class="rv">The Couple</h2><i class="orn"></i>
  <div class="couple-grid rv">
   <div class="couple-card">
-   <img class="couple-img" src="https://i.ibb.co/NRKYkgF/IMG-20261205-WA0014.jpg" alt="Himanshu" loading="lazy">
-   <h3 id="cGroomName">Himanshu</h3>
-   <p id="cGroomBio">The Groom</p>
+   <img class="couple-img" src="https://i.ibb.co/NRKYkgF/IMG-20261205-WA0014.jpg" alt="Pratik" loading="lazy">
+   <h3 id="cGroomName">Pratik</h3>
+   <div class="role">The Groom</div>
+   <p id="cGroomBio">Son of Rajkiran Desai &amp; Sangita Desai</p>
   </div>
   <div class="couple-card">
-   <img class="couple-img" src="https://i.ibb.co/BKgTvKKM/IMG-20261205-WA0013.jpg" alt="Himanshi" loading="lazy">
-   <h3 id="cBrideName">Himanshi</h3>
-   <p id="cBrideBio">The Bride</p>
+   <img class="couple-img" src="https://i.ibb.co/BKgTvKKM/IMG-20261205-WA0013.jpg" alt="Shraddha" loading="lazy">
+   <h3 id="cBrideName">Shraddha</h3>
+   <div class="role">The Bride</div>
+   <p id="cBrideBio">Daughter of Anandrao Patil &amp; Sangeeta Patil</p>
   </div>
  </div>
 </div></section>
+
+<!-- OUR STORY SECTION -->
+<section><div class="wrap"><h2 class="rv">Our Story</h2><i class="orn"></i><div class="prose rv" id="story"></div></div></section>
 
 <section class="alt"><div class="wrap"><p class="eyebrow rv">Counting down to</p><h2 class="rv" id="cdh"></h2>
  <div class="cd rv" id="cd" aria-live="off"><div><b id="d">–</b><small>Days</small></div><div><b id="h">–</b><small>Hours</small></div><div><b id="m">–</b><small>Min</small></div><div><b id="s">–</b><small>Sec</small></div></div>
@@ -164,7 +174,7 @@ select option{color:#000}
  </form></div></section>
 
 <section class="fin alt" style="background:radial-gradient(ellipse at 50% 40%,#6b1424,var(--deep) 70%)"><div class="wrap"><p class="eyebrow rv">Together with their families</p>
- <p class="names rv" id="fnames"></p><p class="date rv" id="fdate"></p><i class="orn"></i><p class="rv" id="foot"></p><p class="rv" id="fam" style="opacity:.8"></p></div></section>
+ <p class="names rv" id="fnames"></p><p class="date rv" id="fdate"></p><i class="orn"></i><p class="rv" id="foot"></p><p class="rv" id="fam" style="opacity:.85;margin-top:.6rem"></p></div></section>
 </main>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Photo gallery"><span class="n" id="ln"></span><button class="x" id="lx" type="button" aria-label="Close">✕</button><button class="p" id="lp" type="button" aria-label="Previous">‹</button><div class="box" id="lbx"></div><button class="q" id="lq" type="button" aria-label="Next">›</button></div>
@@ -173,16 +183,53 @@ select option{color:#000}
 /* ===== CLIENT CONFIG ===== */
 const WEDDING_CONFIG={
  mode:"live",
- bride:"Himanshi", groom:"Himanshu", nameOrder:"groom-first", initials:"H & H",
+ bride:"Shraddha", groom:"Pratik", nameOrder:"groom-first", initials:"P & S",
+ groomParents:"Son of Rajkiran Desai & Sangita Desai",
+ brideParents:"Daughter of Anandrao Patil & Sangeeta Patil",
  blessingLine:"With the blessings of our families", heroSubtitle:"Wedding Invitation",
- weddingDateTime:"2026-12-31T18:51:00+05:30", timeZone:"Asia/Kolkata",
- venueName:"Home town", venueAddress:"Bangalore", mapsUrl:"",
+ weddingDateTime:"2027-02-21T13:20:00+05:30", timeZone:"Asia/Kolkata",
+ venueName:"Parvati Lawns",
+ venueAddress:"Parvati Lawns, Patan Rd, Vijaynagar, Padalikese, Maharashtra 415114",
+ mapsUrl:"https://maps.app.goo.gl/6nUCAJiqQ4RaK69H9",
  dressCode:"Jewel tones & traditional attire",
- welcomeMessage:"We joyfully invite you to share in the celebration of our wedding. Your presence will make our day truly complete.",
- footerMessage:"Thank you for being part of our story.", familiesLine:"",
- rsvpWhatsApp:"916008161518", rsvpEndpoint:"",
+ welcomeParagraphs:[
+   "With hearts full of joy and gratitude, we invite you to be a part of our special celebration.",
+   "Your presence, blessings and good wishes would mean the world to us as we begin this beautiful new chapter of our lives.",
+   "Please join us with your family to celebrate love, togetherness and the beginning of our forever.",
+   "We look forward to celebrating these unforgettable moments with you!"
+ ],
+ welcomeSignOff:"With love,\nThe Families",
+ storyParagraphs:[
+   "Every love story is beautiful, but ours is our favourite.",
+   "What began as two individual journeys slowly became one beautiful story filled with countless memories, laughter, understanding and unconditional love.",
+   "Through every little moment, we discovered that the greatest happiness lies in having someone to share life\u2019s journey with.",
+   "Today, surrounded by the love and blessings of our families, we are taking the next beautiful step together — promising a lifetime of togetherness, friendship and love.",
+   "And we cannot wait to begin this forever with you by our side."
+ ],
+ footerMessage:"Thank you for being part of our story.",
+ familiesLine:"Rajkiran & Sangita Desai · Anandrao & Sangeeta Patil",
+ rsvpWhatsApp:"", rsvpEndpoint:"",
  events:[
-   {name:"Wedding", date:"2026-12-31", time:"18:51", venue:"Home town, Bangalore", dress:"", map:""}
+   {
+     name:"Haldi",
+     date:"2027-02-21",
+     time:"10:00",
+     displayDate:"21 February 2027",
+     displayTime:"10:00 AM",
+     venue:"Parvati Lawns, Patan Rd, Vijaynagar, Padalikese, Maharashtra 415114",
+     dress:"",
+     map:"https://maps.app.goo.gl/6nUCAJiqQ4RaK69H9"
+   },
+   {
+     name:"Wedding",
+     date:"2027-02-21",
+     time:"13:20",
+     displayDate:"21 February 2027",
+     displayTime:"01:20 PM",
+     venue:"Parvati Lawns, Patan Rd, Vijaynagar, Padalikese, Maharashtra 415114",
+     dress:"",
+     map:"https://maps.app.goo.gl/6nUCAJiqQ4RaK69H9"
+   }
  ],
  photos:[
    "https://i.ibb.co/RkXJ2XSx/IMG-20261205-WA0010.jpg",
@@ -200,13 +247,17 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 $("bless").textContent=C.blessingLine;$("sub").textContent=C.heroSubtitle;
 $("names").innerHTML=`<span>${esc(pair[0])}</span><em>&amp;</em><span>${esc(pair[1])}</span>`;
 $("fnames").innerHTML=`${esc(pair[0])} <em style="display:inline">&amp;</em> ${esc(pair[1])}`;
+$("cGroomName").textContent=C.groom;$("cGroomBio").textContent=C.groomParents;
+$("cBrideName").textContent=C.bride;$("cBrideBio").textContent=C.brideParents;
 const dstr=isNaN(T)?"":fmt({day:"numeric",month:"long",year:"numeric"}).toUpperCase();
 $("hdate").textContent=$("fdate").textContent=dstr;$("cdh").textContent=dstr;
-$("welcome").textContent=C.welcomeMessage;$("foot").textContent=C.footerMessage;$("fam").textContent=C.familiesLine;
+$("welcome").innerHTML=C.welcomeParagraphs.map(p=>`<p>${esc(p)}</p>`).join("")+(C.welcomeSignOff?`<p class="sig">${esc(C.welcomeSignOff).replace(/\n/g,"<br>")}</p>`:"");
+$("story").innerHTML=C.storyParagraphs.map((p,i)=>`<p${i===0?' class="lead"':""}>${esc(p)}</p>`).join("");
+$("foot").textContent=C.footerMessage;$("fam").textContent=C.familiesLine;
 $("vn").textContent=C.venueName;$("va").textContent=C.venueAddress;$("dc").textContent=C.dressCode;
 const dir=$("dir");C.mapsUrl?dir.href=C.mapsUrl:(dir.style.display="none");
 
-$("tl").innerHTML=C.events.map(e=>`<article class="ev rv"><h3>${esc(e.name)}</h3><p>${esc(e.date)} · ${esc(e.time)}<br>${esc(e.venue)}${e.dress?`<br><em>Dress: ${esc(e.dress)}</em>`:""}${e.map?`<br><a href="${esc(e.map)}" target="_blank" rel="noopener">Directions</a>`:""}</p></article>`).join("");
+$("tl").innerHTML=C.events.map(e=>`<article class="ev rv"><h3>${esc(e.name)}</h3><p>${esc(e.displayDate||e.date)} · ${esc(e.displayTime||e.time)}<br>${esc(e.venue)}${e.dress?`<br><em>Dress: ${esc(e.dress)}</em>`:""}${e.map?`<br><a href="${esc(e.map)}" target="_blank" rel="noopener">Directions</a>`:""}</p></article>`).join("");
 
 /* countdown */
 function tick(){const ms=T-Date.now();if(isNaN(T))return;
@@ -242,7 +293,7 @@ $("lbx").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;
 $("rsvp").onsubmit=async e=>{e.preventDefault();const t=`RSVP — ${$("rn").value}: Message: ${$("rm").value}`,o=$("rmsg");
  if(C.rsvpEndpoint){try{const r=await fetch(C.rsvpEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:$("rn").value,message:$("rm").value})});o.textContent=r.ok?"Thank you — your RSVP was received.":"Sorry, the RSVP could not be sent. Please try again."}catch{o.textContent="Network error — RSVP not sent."}}
  else if(C.rsvpWhatsApp){open(`https://wa.me/${C.rsvpWhatsApp.replace(/\D/g,"")}?text=${encodeURIComponent(t)}`,"_blank","noopener");o.textContent="Opening WhatsApp — please press send there to confirm."}
- else o.textContent="RSVP is not configured yet. Nothing was sent."};
+ else o.textContent="Thank you for your warm wishes! RSVP WhatsApp number will be updated soon."};
 
 $("wish").onclick=()=>{for(let i=0;i<7;i++){const l=document.createElement("i");l.className="lantern";l.style.left=(10+Math.random()*80)+"vw";l.style.setProperty("--x",(Math.random()*80-40)+"px");l.style.animationDelay=i*.25+"s";document.body.appendChild(l);setTimeout(()=>l.remove(),9000)}};
 
